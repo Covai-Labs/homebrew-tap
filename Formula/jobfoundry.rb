@@ -14,13 +14,13 @@
 class Jobfoundry < Formula
   desc "Local-first AI resume tailor, job application tracker, and scoring core"
   homepage "https://github.com/Covai-Labs/JobFoundry"
-  version "0.15.0"
+  version "0.15.1"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/Covai-Labs/JobFoundry/releases/download/v0.15.0/jobfoundry-0.15.0-darwin-arm64.tar.gz"
-      sha256 "678b2f2160ed6804a86e2fd9eb5945217a8ad9d73412a23b4d9ebb7eb02ce438"
+      url "https://github.com/Covai-Labs/JobFoundry/releases/download/v0.15.1/jobfoundry-0.15.1-darwin-arm64.tar.gz"
+      sha256 "f02cb4e0978dfe24e77313aa62a10882c3d74ba2d2fb2d310dd76f2267dbb2f9"
     end
   end
 
